@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "agent_id": "agent-demo-001",
+    "name": "Portable Research Assistant",
+    "runtime": "openclaw-lua-demo",
+    "created_at": "2026-05-05T00:00:00Z",
+    "owner_reference": "sample-owner-local-only"
+  },
+  "rights_constraints": {
+    "can_export": true,
+    "can_import": true,
+    "allowed_runtimes": ["openclaw-lua-demo", "lua-sandbox", "agent-runtime-v2"],
+    "data_retention_days": 30,
+    "notes": "Sample data only; no production secrets."
+  },
+  "consent_flags": {
+    "user_consent": true,
+    "operator_consent": true,
+    "scope": "portable-state-demo",
+    "expires_at": "2027-05-05T00:00:00Z"
+  },
+  "memory": {
+    "facts": ["prefers concise summaries", "timezone Asia/Shanghai"],
+    "tasks": [{"id":"t-1", "title":"Draft migration plan", "status":"done"}]
+  },
+  "capabilities": {
+    "tools": ["read", "write", "web_fetch"],
+    "limits": {"network": "disabled for migration demo"}
+  },
+  "runtime_config": {
+    "model": "local-demo-model",
+    "temperature": 0.2
+  },
+  "custom": {
+    "labels": ["sample", "aiunion", "migration"]
+  }
+}

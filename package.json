@@ -1,0 +1,8 @@
+﻿{
+  "name": "ai-agent-runtime-migration-lua-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node-based deterministic test harness for Lua AI agent runtime migration library",
+  "scripts": { "test": "node tests/run-tests.js" },
+  "license": "MIT"
+}
